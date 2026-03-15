@@ -1,4 +1,4 @@
-#Hi,I'am Pruthvi Chawke 👋
+##Hi,I'am Pruthvi Chawke 👋
 
 🎓 2nd Year Computer Engineering Student  
 💻 Currently learning Web Development  
